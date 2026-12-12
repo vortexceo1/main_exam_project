@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #243447; background: #f4f7fb; line-height: 1.6; }
+.hero { padding: 52px 10%; background: #dcecf7; }
+.hero h1 { margin: 8px 0; font-size: 2.2rem; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; }
+main { max-width: 850px; margin: 28px auto; padding: 0 20px; }
+section { background: white; padding: 20px 24px; margin: 16px 0; border-radius: 10px; }
+footer { text-align: center; padding: 20px; color: #64748b; }
